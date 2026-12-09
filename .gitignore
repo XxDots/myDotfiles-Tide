@@ -1,0 +1,13 @@
+# File hasil generate (dibuat ulang oleh matugen / install.sh)
+config/matugen/colors.json
+config/tide-island/colors.json
+config/kitty/matugen-colors.conf
+
+# Binary / aset desain
+*.pkg.tar.zst
+*.vectorcraft
+
+# OS / editor
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,14 @@
+[config]
+
+[templates.tide_island]
+input_path = "~/.config/matugen/templates/tide-island-colors.json"
+output_path = "~/.config/tide-island/colors.json"
+
+[templates.kde]
+input_path = "~/.config/matugen/templates/kde-colors.colors"
+output_path = "~/.local/share/color-schemes/Matugen.colors"
+
+[templates.kitty]
+input_path = "~/.config/matugen/templates/kitty-colors.conf"
+output_path = "~/.config/kitty/matugen-colors.conf"
+post_hook = "pkill -SIGUSR1 -x kitty 2>/dev/null || true"
