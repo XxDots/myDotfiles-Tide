@@ -1,6 +1,7 @@
 {
     "bodyFontSize": 12,
     "clockFormat": "24",
+    "disableAutoExpandOnTrackChange": true,
     "dndEnabled": false,
     "dynamicIslandLeftSwipeItems": [
         "battery",
@@ -8,21 +9,22 @@
         "ram"
     ],
     "dynamicIslandMiddleAction": "toggleClipboard",
-    "dynamicIslandMiddleButton": 2,
+    "dynamicIslandMiddleButton": 3,
     "dynamicIslandPrimaryAction": "toggleExpandedPlayer",
     "dynamicIslandPrimaryButton": 1,
     "dynamicIslandSecondaryAction": "toggleControlCenter",
-    "dynamicIslandSecondaryButton": 3,
+    "dynamicIslandSecondaryButton": 2,
     "hoverExpandAction": 2,
     "iconFontSize": 12,
     "islandAboveFullscreen": false,
     "islandAutoHideEnabled": false,
     "islandBackgroundOpacity": 80,
-    "islandExclusiveZone": 10,
+    "islandExclusiveZone": 20,
     "islandHeight": 30,
+    "islandOutputs": null,
     "islandShowWorkspaceOnAutoHide": false,
     "islandStyle": "island",
-    "islandTopMargin": 5,
+    "islandTopMargin": 10,
     "islandWidth": 90,
     "lockscreenWallpaperPath": null,
     "lyricsCavaEnabled": true,
@@ -33,5 +35,6 @@
     "wallpaperLibraryPath": "/home/oreo/Pictures",
     "wallpaperPywalEnabled": false,
     "wallpaperTransitionType": "simple",
-    "weatherEnabled": false
+    "weatherEnabled": false,
+    "weatherRefreshInterval": 7200000
 }
