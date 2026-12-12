@@ -27,6 +27,11 @@ hl.on("hyprland.start", function()
 end)
 
 -- awww for wallpaper
-hl.on("hyprland.start", function ()
-    hl.exec_cmd("awww-daemon")
+hl.on("hyprland.start", function()
+	hl.exec_cmd("awww-daemon")
+end)
+
+-- GNOME keyring untuk kredential Zed (login/key)
+hl.on("hyprland.start", function()
+	hl.exec_cmd("/usr/bin/gnome-keyring-daemon --start --components=secrets")
 end)
