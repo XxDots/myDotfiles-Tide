@@ -1,6 +1,6 @@
-------------------------
+--------------------
 ---- WINDOW RULES ----
-------------------------
+--------------------
 
 -- See https://wiki.hypr.land/configuring/core/rules/
 
@@ -61,4 +61,13 @@ hl.window_rule({
 
 	move = "20 monitor_h-120",
 	float = true,
+})
+
+-- Nautilus: floating + center
+hl.window_rule({
+	name = "nautilus-center-float",
+	match = { class = "^(nautilus|org.gnome.Nautilus)$" },
+
+	float = true,
+	center = true,
 })
